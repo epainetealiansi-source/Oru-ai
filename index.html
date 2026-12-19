@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORU AI</title>
+<style>
+body {
+  margin: 0;
+  padding: 25px;
+  background: #101522;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  text-align: center;
+  padding: 25px 0;
+}
+.logo {
+  background: #7257ee;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 18px;
+  font-size: 30px;
+  font-weight: bold;
+}
+h1 { font-size: 30px; }
+p { color: #aab2c5; }
+.card {
+  background: #1c2535;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+}
+label {
+  display: block;
+  margin: 15px 0 8px;
+}
+textarea, input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #101522;
+  color: white;
+  border: 1px solid #47536b;
+  border-radius: 10px;
+  font-size: 16px;
+}
+textarea { height: 120px; }
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #7257ee;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">O</div>
+<h1>ORU AI</h1>
+<p>Mon assistant personnel intelligent</p>
+</header>
+
+<div class="card">
+<h2>💬 Préparer une réponse</h2>
+
+<label>Nom du contact</label>
+<input id="contact" placeholder="Nom du contact">
+
+<label>Message reçu</label>
+<textarea id="message" placeholder="Colle le message reçu ici"></textarea>
+
+<label>Réponse proposée</label>
+<textarea id="reply" placeholder="Écris ta réponse ici"></textarea>
+
+<button onclick="navigator.clipboard.writeText(document.getElementById('reply').value).then(()=>alert('Réponse copiée !'))">
+📋 Copier ma réponse
+</button>
+</div>
+
+<div class="card">
+<h2>🛡️ Mon contrôle</h2>
+<p>ORU AI prépare tes réponses. Tu vérifies et tu approuves avant tout envoi.</p>
+</div>
+
+</body>
+</html>
